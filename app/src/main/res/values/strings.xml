@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">onDeviceLLM</string>
+    <string-array name="llm_models">
+        <item>Gemma 2B</item>
+        <item>Phi-3 Mini</item>
+        <item>Other Model</item>
+    </string-array>
+</resources>
